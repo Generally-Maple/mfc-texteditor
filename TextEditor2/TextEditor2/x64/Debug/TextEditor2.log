@@ -1,0 +1,9 @@
+﻿  MainFrm.cpp
+  TextEditor2.cpp
+  TextEditor2Doc.cpp
+D:\c++2\TextEditor2\TextEditor2Doc.cpp(99,30): warning C4244: “初始化”: 从“ULONGLONG”转换到“DWORD”，可能丢失数据
+  (编译源文件“/TextEditor2Doc.cpp”)
+  
+  TextEditor2View.cpp
+  正在生成代码...
+  TextEditor2.vcxproj -> D:\c++2\TextEditor2\x64\Debug\TextEditor2.exe
